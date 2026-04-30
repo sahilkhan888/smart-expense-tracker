@@ -80,7 +80,7 @@ export default function InsightsScreen() {
           <div
             className={[
               'mt-2 inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium',
-              diff < 0 ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-700',
+              diff < 0 ? 'bg-ink-100 text-ink-900' : 'bg-ink-900 text-white',
             ].join(' ')}
           >
             {diff < 0 ? <TrendingDown size={12} /> : <TrendingUp size={12} />}
@@ -160,7 +160,7 @@ export default function InsightsScreen() {
                 contentStyle={{ borderRadius: 12, border: '1px solid #e2e8f0', fontSize: 12 }}
                 cursor={{ fill: '#f1f5f9' }}
               />
-              <Bar dataKey="amount" fill="#0d9488" radius={[6, 6, 0, 0]} />
+              <Bar dataKey="amount" fill="#0f172a" radius={[6, 6, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </div>

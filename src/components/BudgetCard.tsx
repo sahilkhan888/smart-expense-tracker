@@ -34,7 +34,7 @@ export default function BudgetCard() {
   const pct = budget > 0 ? Math.min(100, (spent / budget) * 100) : 0;
   const overshoot = budget > 0 && spent > budget;
   const barColor =
-    pct >= 100 ? 'bg-rose-500' : pct >= 70 ? 'bg-amber-500' : 'bg-brand-500';
+    pct >= 100 ? 'bg-white' : pct >= 70 ? 'bg-ink-200' : 'bg-ink-400';
 
   const monthName = now.toLocaleString('en-IN', { month: 'long' });
   const diff = spent - previous;
@@ -125,8 +125,8 @@ export default function BudgetCard() {
           className={[
             'mt-4 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-medium',
             diff < 0
-              ? 'bg-emerald-400/15 text-emerald-100'
-              : 'bg-amber-400/15 text-amber-100',
+              ? 'bg-white/15 text-white'
+              : 'bg-white/10 text-ink-200',
           ].join(' ')}
         >
           {diff < 0 ? <TrendingDown size={12} /> : <TrendingUp size={12} />}

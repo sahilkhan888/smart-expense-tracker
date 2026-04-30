@@ -86,9 +86,9 @@ export default function VoiceCaptureSheet({ open, onClose, onParsed, onSwitchToT
             <div className="relative w-32 h-32 my-4 flex items-center justify-center">
               {phase === 'listening' && (
                 <>
-                  <span className="absolute inset-0 rounded-full bg-brand-500/30 animate-pulse-ring" />
+                  <span className="absolute inset-0 rounded-full bg-ink-900/30 animate-pulse-ring" />
                   <span
-                    className="absolute inset-0 rounded-full bg-brand-500/20 animate-pulse-ring"
+                    className="absolute inset-0 rounded-full bg-ink-900/20 animate-pulse-ring"
                     style={{ animationDelay: '0.4s' }}
                   />
                 </>
@@ -99,7 +99,7 @@ export default function VoiceCaptureSheet({ open, onClose, onParsed, onSwitchToT
                 className={[
                   'relative w-24 h-24 rounded-full flex items-center justify-center transition',
                   phase === 'listening'
-                    ? 'bg-rose-500 shadow-fab text-white'
+                    ? 'bg-ink-700 shadow-fab text-white'
                     : 'bg-brand-700 shadow-fab text-white active:scale-95',
                 ].join(' ')}
               >

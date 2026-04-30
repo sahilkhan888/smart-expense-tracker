@@ -103,7 +103,7 @@ export default function TransactionEditSheet({ open, txn, onClose }: Props) {
         <div className="flex gap-3 pt-2">
           <button
             onClick={remove}
-            className="rounded-full px-4 py-3 bg-rose-50 text-rose-600 font-medium inline-flex items-center gap-2"
+            className="rounded-full px-4 py-3 bg-ink-100 text-ink-900 font-medium inline-flex items-center gap-2"
           >
             <Trash2 size={16} />
             Delete

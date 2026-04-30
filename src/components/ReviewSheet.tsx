@@ -42,8 +42,8 @@ export default function ReviewSheet({ open, onClose, items, source, onConfirm }:
     >
       {draft.length === 0 ? (
         <div className="py-10 text-center">
-          <div className="w-14 h-14 rounded-full bg-amber-100 mx-auto mb-3 flex items-center justify-center">
-            <AlertCircle className="text-amber-700" size={26} />
+          <div className="w-14 h-14 rounded-full bg-ink-100 mx-auto mb-3 flex items-center justify-center">
+            <AlertCircle className="text-ink-900" size={26} />
           </div>
           <p className="text-ink-700 font-medium mb-1">Couldn't catch any expenses</p>
           <p className="text-sm text-ink-500 mb-5">
@@ -94,7 +94,7 @@ export default function ReviewSheet({ open, onClose, items, source, onConfirm }:
                       <div className="flex items-center gap-2 mt-0.5">
                         <span className={`text-xs ${meta.fg}`}>{meta.label}</span>
                         {p.confidence === 'low' && (
-                          <span className="text-[10px] uppercase tracking-wide text-amber-700 bg-amber-50 rounded-full px-2 py-0.5">
+                          <span className="text-[10px] uppercase tracking-wide text-ink-900 bg-ink-100 rounded-full px-2 py-0.5">
                             check category
                           </span>
                         )}
@@ -117,7 +117,7 @@ export default function ReviewSheet({ open, onClose, items, source, onConfirm }:
                     <button
                       onClick={() => remove(i)}
                       aria-label="Delete"
-                      className="w-9 h-9 rounded-full text-ink-400 hover:text-rose-600 hover:bg-rose-50 flex items-center justify-center"
+                      className="w-9 h-9 rounded-full text-ink-400 hover:text-ink-900 hover:bg-ink-100 flex items-center justify-center"
                     >
                       <Trash2 size={16} />
                     </button>

@@ -70,7 +70,7 @@ export default function ProfileScreen() {
           </div>
           <div
             className={`w-9 h-9 rounded-full flex items-center justify-center ${
-              isSpeechSupported() ? 'bg-emerald-50 text-emerald-700' : 'bg-ink-100 text-ink-500'
+              isSpeechSupported() ? 'bg-ink-900 text-white' : 'bg-ink-100 text-ink-500'
             }`}
           >
             <Mic size={16} />
@@ -101,7 +101,7 @@ export default function ProfileScreen() {
             </button>
             <button
               onClick={clearAll}
-              className="flex-1 rounded-full px-4 py-2.5 bg-rose-600 text-white text-sm font-medium"
+              className="flex-1 rounded-full px-4 py-2.5 bg-ink-900 text-white text-sm font-medium"
             >
               Yes, clear everything
             </button>
@@ -109,7 +109,7 @@ export default function ProfileScreen() {
         ) : (
           <button
             onClick={() => setConfirmingClear(true)}
-            className="rounded-full px-4 py-2.5 bg-rose-50 text-rose-600 text-sm font-medium inline-flex items-center gap-2"
+            className="rounded-full px-4 py-2.5 bg-ink-100 text-ink-900 text-sm font-medium inline-flex items-center gap-2"
           >
             <Trash2 size={14} />
             Clear all data

@@ -4,18 +4,18 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Calm muted teal as primary
+        // Monochrome — `brand` is aliased to grayscale so legacy brand-* classes stay valid
         brand: {
-          50: '#f0fdfa',
-          100: '#ccfbf1',
-          200: '#99f6e4',
-          300: '#5eead4',
-          400: '#2dd4bf',
-          500: '#14b8a6',
-          600: '#0d9488',
-          700: '#0f766e',
-          800: '#115e59',
-          900: '#134e4a',
+          50: '#f8fafc',
+          100: '#f1f5f9',
+          200: '#e2e8f0',
+          300: '#cbd5e1',
+          400: '#94a3b8',
+          500: '#475569',
+          600: '#1f2937',
+          700: '#0f172a',
+          800: '#000000',
+          900: '#000000',
         },
         ink: {
           900: '#0f172a',
@@ -30,7 +30,7 @@ export default {
       },
       boxShadow: {
         soft: '0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 16px rgba(15, 23, 42, 0.06)',
-        fab: '0 8px 24px rgba(13, 148, 136, 0.35), 0 2px 6px rgba(13, 148, 136, 0.25)',
+        fab: '0 8px 24px rgba(15, 23, 42, 0.35), 0 2px 6px rgba(15, 23, 42, 0.25)',
         sheet: '0 -8px 32px rgba(15, 23, 42, 0.18)',
       },
       fontFamily: {
